@@ -1,16 +1,36 @@
-## Hi there 👋
+Hi, I’m Shaik Abdulla Basha 👋
 
-<!--
-**abdulla-ai-dev/abdulla-ai-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE (Artificial Intelligence) Student | Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+🎓 Currently pursuing B.Tech at G. Pullaiah College of Engineering and Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Artificial Intelligence, Machine Learning and Software Development.
+
+🛠️ Technical Skills
+
+* Python
+* C Programming
+* Java
+* SQL
+* DBMS
+
+🌱 Currently Learning
+
+* Machine Learning
+* Artificial Intelligence
+* Data Science
+
+🎯 Goals
+
+* Build practical AI/ML projects.
+* Improve my programming skills.
+* Gain industry experience through internships.
+
+🤝 Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/shaik-abdulla-basha-41b27a31a
+* GitHub: https://github.com/abdulla-ai-dev
+
+⸻
+
+Always learning and building! 🚀
